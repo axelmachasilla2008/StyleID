@@ -269,6 +269,28 @@ export const CATALOG = [
 
     // ---------- Prendas agregadas (fotos generadas con IA) ----------
     { genero: 'hombre', categoria: 'conjuntos', name: 'Traje azul marino', tags: 'saco formal', price: 165, color: 'azul', estilo: 'elegante', img: 'https://res.cloudinary.com/i7u5kw04/image/upload/f_auto,q_auto,w_900/v1794951853/styleid/productos-catalogo/n25-traje-azul-marino.jpg', sizes: ['XS', 'S', 'M', 'L', 'XL'],
-        desc: 'Traje de saco y pantalón en azul marino. Una alternativa moderna al negro.' }
+        desc: 'Traje de saco y pantalón en azul marino. Una alternativa moderna al negro.' },
+
+    // Más prendas multicolor, lila, doradas y plateadas: cada color tiene al menos 5
+    { genero: 'mujer', categoria: 'camisas', name: 'Blusa estampada multicolor', tags: 'floral flores', price: 38, color: 'multicolor', estilo: 'romantico', img: 'https://res.cloudinary.com/i7u5kw04/image/upload/f_auto,q_auto,w_900/v1795798501/styleid/productos-catalogo/n66-blusa-estampada-multicolor.jpg', sizes: ROPA,
+        desc: 'Blusa de manga corta con estampado floral de colores vivos. Fresca y alegre.' },
+    { genero: 'hombre', categoria: 'camisas', name: 'Camisa hawaiana multicolor', tags: 'tropical verano playa', price: 40, color: 'multicolor', estilo: 'urbano', img: 'https://res.cloudinary.com/i7u5kw04/image/upload/f_auto,q_auto,w_900/v1795798502/styleid/productos-catalogo/n67-camisa-hawaiana-multicolor.jpg', sizes: ROPA,
+        desc: 'Camisa de manga corta con estampado tropical. Ideal para el calor y la playa.' },
+    { genero: 'mujer', categoria: 'bolsos', name: 'Bolso tejido multicolor', tags: 'crochet artesanal', price: 46, color: 'multicolor', estilo: 'romantico', img: 'https://res.cloudinary.com/i7u5kw04/image/upload/f_auto,q_auto,w_900/v1795798503/styleid/productos-catalogo/n68-bolso-tejido-multicolor.jpg', sizes: TALLA_UNICA,
+        desc: 'Bolso de hombro tejido a mano con franjas de colores y borla.' },
+    { genero: 'hombre', categoria: 'zapatos', name: 'Zapatilla retro multicolor', tags: 'tenis sneaker', price: 76, color: 'multicolor', estilo: 'urbano', img: 'https://res.cloudinary.com/i7u5kw04/image/upload/f_auto,q_auto,w_900/v1795798504/styleid/productos-catalogo/n69-zapatilla-retro-multicolor.jpg', sizes: ['39', '40', '41', '42', '43'],
+        desc: 'Zapatilla de estilo retro con bloques de colores. Para destacar en la calle.' },
+    { genero: 'mujer', categoria: 'conjuntos', name: 'Conjunto deportivo lila', tags: 'top leggings gym', price: 54, color: 'lila', estilo: 'deportivo', img: 'https://res.cloudinary.com/i7u5kw04/image/upload/f_auto,q_auto,w_900/v1795798504/styleid/productos-catalogo/n70-conjunto-deportivo-lila.jpg', sizes: ROPA,
+        desc: 'Top deportivo y leggings en lila. Cómodo para entrenar o el día a día.' },
+    { genero: 'mujer', categoria: 'zapatos', name: 'Sandalia lila de tiras', tags: 'tacon bajo', price: 48, color: 'lila', estilo: 'elegante', img: 'https://res.cloudinary.com/i7u5kw04/image/upload/f_auto,q_auto,w_900/v1795798505/styleid/productos-catalogo/n71-sandalia-lila-de-tiras.jpg', sizes: ['35', '36', '37', '38', '39'],
+        desc: 'Sandalia de tiras finas con tacón bajo. Delicada y cómoda.' },
+    { genero: 'hombre', categoria: 'camisas', name: 'Camisa lila de lino', tags: 'manga larga', price: 46, color: 'lila', estilo: 'clasico', img: 'https://res.cloudinary.com/i7u5kw04/image/upload/f_auto,q_auto,w_900/v1795798505/styleid/productos-catalogo/n72-camisa-lila-de-lino.jpg', sizes: ROPA,
+        desc: 'Camisa de lino en lila claro. Fresca y diferente para una ocasión especial.' },
+    { genero: 'mujer', categoria: 'accesorios', name: 'Aretes de aro dorados', tags: 'argollas joya', price: 24, color: 'dorado', estilo: 'elegante', img: 'https://res.cloudinary.com/i7u5kw04/image/upload/f_auto,q_auto,w_900/v1795798506/styleid/productos-catalogo/n73-aretes-de-aro-dorados.jpg', sizes: TALLA_UNICA,
+        desc: 'Aretes de aro grandes en dorado brillante. Un clásico que ilumina el rostro.' },
+    { genero: 'hombre', categoria: 'accesorios', name: 'Reloj dorado', tags: 'pulsera', price: 85, color: 'dorado', estilo: 'elegante', img: 'https://res.cloudinary.com/i7u5kw04/image/upload/f_auto,q_auto,w_900/v1795798507/styleid/productos-catalogo/n74-reloj-dorado.jpg', sizes: TALLA_UNICA,
+        desc: 'Reloj de pulsera dorado con esfera blanca. Elegante para cualquier traje.' },
+    { genero: 'mujer', categoria: 'bolsos', name: 'Cartera de fiesta plateada', tags: 'clutch noche', price: 52, color: 'plateado', estilo: 'elegante', img: 'https://res.cloudinary.com/i7u5kw04/image/upload/f_auto,q_auto,w_900/v1795798507/styleid/productos-catalogo/n75-cartera-de-fiesta-plateada.jpg', sizes: TALLA_UNICA,
+        desc: 'Cartera de mano plateada y brillante. El toque final para una noche de gala.' }
 ];
 

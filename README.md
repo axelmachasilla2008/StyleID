@@ -5,7 +5,7 @@
 > Está en el plan gratuito de Render: si nadie la visitó en un rato, la primera carga tarda unos 50 segundos.
 
 Tienda web de ropa para mujer y hombre hecha en Ecuador. Incluye catálogo de
-100 prendas con filtros, carrito, pedidos con seguimiento, opiniones con
+110 prendas con filtros, carrito, pedidos con seguimiento, opiniones con
 estrellas, favoritos, asesora de estilo con IA y panel de administrador.
 
 **Tecnologías:** React 19 + Vite (frontend) · Express 4 + MongoDB Atlas (backend) · Cloudinary (fotos)
@@ -50,7 +50,7 @@ StyleID/
 |---|---|
 | `inicio.html` | Portada, historia de la marca, registro e inicio de sesión, tema claro/oscuro |
 | `sala.html` | Tienda principal: logo 3D, categorías, tendencias, novedades y comentarios |
-| `catalogo.html` | 100 prendas con filtros por género, categoría, color, estilo, talla y precio |
+| `catalogo.html` | 110 prendas con filtros por género, categoría, color, estilo, talla y precio |
 | `estilo.html` | «Escoge tu estilo»: chat con la asesora de IA |
 | `ordenes.html` | Mis pedidos (seguimiento por etapas) y mis favoritos |
 | `informacion.html` | Pagos, envíos, cambios, tallas, contacto y cookies |
